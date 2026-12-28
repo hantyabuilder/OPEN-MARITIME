@@ -1,0 +1,6 @@
+{
+  "name": "open-maritime-vessel-tracker",
+  "description": "Open-source Maritime Vessel, Port Congestion & AIS Telemetry Tracking System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
